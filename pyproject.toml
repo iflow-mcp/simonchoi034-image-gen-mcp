@@ -1,5 +1,5 @@
 [project]
-name = "image-gen-mcp"
+name = "iflow-mcp_simonchoi034-image-gen-mcp"
 dynamic = ["version"]
 description = "MCP image generation server with modular engines and routing"
 readme = "README.md"
@@ -26,13 +26,14 @@ classifiers = [
     "Intended Audience :: Developers",
     "License :: OSI Approved :: MIT License",
     "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
     "Topic :: Software Development :: Libraries :: Python Modules",
     "Topic :: Scientific/Engineering :: Artificial Intelligence",
     "Topic :: Multimedia :: Graphics",
 ]
-requires-python = ">=3.12"
+requires-python = ">=3.11"
 dependencies = [
   "pydantic>=2.8.0",
   "pydantic-settings>=2.3.0",
@@ -149,7 +150,7 @@ asyncio_mode = "auto"
 max-line-length = 120
 disable = [
     # intentionally turned off
-    "broad-except",
+    "broad-exception",
     "c-extension-no-member",
     "comparison-with-itself",
     "import-error",
@@ -163,7 +164,7 @@ disable = [
     "no-member",
     "no-name-in-module",
     "not-an-iterable",
-    "overridden-final-method",
+    "overridden-final-function",
     "pointless-statement",
     "redundant-keyword-arg",
     "singleton-comparison",
@@ -217,7 +218,7 @@ disable = [
     "arguments-differ",
     "arguments-out-of-order",
     "arguments-renamed",
-    "attribute-defined-outside-init",
+    "attribute-defined-outside-toplevel",
     "comparison-with-callable",
     "dangerous-default-value",
     "deprecated-module",
